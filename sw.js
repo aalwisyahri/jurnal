@@ -1,13 +1,15 @@
-const C = "jt-v2",
+const C = "jt-v4",
   F = [
     "./",
-    "./index.html",
-    "./css/styles.css",
-    "./js/app.js",
-    "./js/sync.js",
-    "./js/firebase-config.js",
-    "./manifest.json",
-    "./img/icon.svg",
+    "index.html",
+    "css/styles.css",
+    "js/app.js",
+    "js/sync.js",
+    "js/firebase-config.js",
+    "manifest.json",
+    "img/icon.svg",
+    "img/icon-192.png",
+    "img/icon-512.png",
   ];
 self.addEventListener("install", (e) =>
   e.waitUntil(caches.open(C).then((c) => c.addAll(F))),
