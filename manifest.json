@@ -1,6 +1,7 @@
 {
     "name": "Jurnal Trade",
     "short_name": "Jurnal",
+    "id": "./",
     "start_url": "./index.html",
     "scope": "./",
     "display": "standalone",

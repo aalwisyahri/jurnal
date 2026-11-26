@@ -1,10 +1,11 @@
-const C = "jt-v4",
+const C = "jt-v5",
   F = [
     "./",
     "index.html",
     "css/styles.css",
     "js/app.js",
     "js/sync.js",
+    "js/install.js",
     "js/firebase-config.js",
     "manifest.json",
     "img/icon.svg",

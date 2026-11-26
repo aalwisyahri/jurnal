@@ -309,3 +309,14 @@ dialog form {
 .login .row button {
   flex: 1;
 }
+[hidden] {
+  display: none !important;
+}
+.inst {
+  position: fixed;
+  right: 16px;
+  bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  z-index: 5;
+  box-shadow: 0 6px 20px #0006;
+  padding: 11px 18px;
+}
